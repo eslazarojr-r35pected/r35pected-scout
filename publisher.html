@@ -5,13 +5,15 @@
 <h1>Studio Publisher</h1>
 <p class="lead">Uploads the creator's own finished videos to the creator's own YouTube channels, only after the creator approves each one.</p>
 <p class="yt"><strong>Uses YouTube API Services.</strong> By using Studio Publisher you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://security.google.com/settings/security/permissions">Revoke access in your Google security settings</a></p>
-<p class="updated">Privacy policy and terms for Studio Publisher · Effective November 9, 2026</p>
+<p class="updated">Privacy policy and terms for Studio Publisher · Effective December 26, 2026</p>
 
 <h2>What it does</h2>
 <ul>
 <li>The creator, Emmanuel S. Lazaro Jr., signs in once with the Google account of each of their own YouTube channels and grants permission to upload videos.</li>
 <li>When the creator approves a finished video in their private dashboard, Studio Publisher uploads it to that channel with the title, description and settings the creator approved, including "made for kids" where it applies and YouTube's altered or synthetic content disclosure.</li>
 <li>It reads the signed-in channel's ID and name only to confirm it is uploading to the right channel.</li>
+<li>Every 6 hours it reads the creator's own channel analytics (views, watch time, impressions and click-through rate per video), read-only, to help the creator decide what to make next.</li>
+<li>With the creator's own Google Drive sign-in, it downloads the video files that brands share by Google Drive link for paid clipping campaigns the creator has joined. When Google limits downloads of a shared file, it copies that file into the creator's Drive, downloads the copy and deletes the copy straight away. It does not open, read or change anything else in the creator's Drive.</li>
 </ul>
 
 <h2>Who uses it</h2>
@@ -19,9 +21,9 @@
 
 <h2>Google user data it uses</h2>
 <ul>
-<li><strong>Permissions requested:</strong> upload videos (<code>youtube.upload</code>) and read the channel's basic details (<code>youtube.readonly</code>).</li>
-<li><strong>Stored:</strong> the sign-in tokens, only on the creator's own computer in a file only the tool can read, and the IDs of the videos it uploaded. Nothing else from the Google account is stored.</li>
-<li><strong>Never:</strong> no viewer data, comments, subscribers or analytics are collected, and nothing is shared with, sold to or uploaded to anyone else.</li>
+<li><strong>Permissions requested:</strong> upload videos (<code>youtube.upload</code>), read the channel's basic details (<code>youtube.readonly</code>), read the channel's analytics (<code>yt-analytics.readonly</code>), and Google Drive (<code>drive</code>), used only for the campaign files described above.</li>
+<li><strong>Stored:</strong> the sign-in tokens, only on the creator's own computer in a file only the tool can read, the IDs of the videos it uploaded, the channel's analytics numbers, and the campaign video files it downloaded. Nothing else from the Google account is stored.</li>
+<li><strong>Never:</strong> no data about individual viewers, no comments and no subscriber lists are collected, nothing else in the creator's Drive is read, and nothing is shared with, sold to or uploaded to anyone else.</li>
 </ul>
 
 <h2>Revoking access and deletion</h2>
